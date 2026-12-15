@@ -75,3 +75,4 @@ Macro to parameter mappings are stored inside the preset and the session, so the
 Tracktion and Dawesome Novum are trademarks of Tracktion Corporation. Windows is a trademark of Microsoft Corporation. Plugin formats and DAW names are property of their respective owners. Version details and release dates are provided for reference.
 
 <!-- m:2ed18913a1 -->
+
